@@ -2,7 +2,7 @@
 
 # Enlace de GIT
 
-https://github.com/daavidolivaa/Informe_Sistema
+https://github.com/daavidolivaa/EjercicioInforne
 
 # Descripción
 
